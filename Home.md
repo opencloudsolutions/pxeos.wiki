@@ -1,0 +1,2 @@
+Welcome to the pxeos wiki!
+OCS Custom fork of Debian 6.0. Stripped down to bare essentials. Modified kernel with low level driver for ethernet interface. Preboot Execution optimized. Very low memory operating system  (VLMOS) with base install taking just under 2gb of NFS space and running with 64mb of ram. [UPDATE] Debian 6 has reached EOL. This project will soon be ported to current Stable release.
